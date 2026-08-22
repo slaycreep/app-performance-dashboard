@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.streamlit/
+.git/
+agent_transactions.csv
